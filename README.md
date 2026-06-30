@@ -1,5 +1,3 @@
-File patched. Here is the final ready-to-publish privacy policy — copy this entire block (everything between the dashed lines):
-
 Privacy Policy — Bounce Quest
 Last updated: June 30, 2026
 
